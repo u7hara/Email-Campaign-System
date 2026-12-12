@@ -3,19 +3,19 @@
 **Developed by: Uthara Menon**
 
 ## 1. Input – CSV File
-
-The application accepts a CSV file containing recipient names and email IDs.
+ 
+This accepts a CSV file containing recipient names and email IDs.
 [View Input CSV](Test_data.csv)
 
 ## 2. Application Overview
 
-The application provides an interface to upload recipient details and initiate the personalized email campaign.
+Interface to upload recipient details and initiate the personalized email campaign.
 
 ![Application Overview](Overview.png)
 
 ## 3. CSV Upload
 
-The application allows users to upload the CSV file successfully.
+Upload the CSV file successfully.
 
 ![Upload Success](Uploaded%20successfully.png)
 
@@ -44,6 +44,7 @@ Displays the status and details of the email-sending process.
 The application provides an option to download the email-sending report.
 
 ![Download Report](Download%20report.png)
+
 
 
 
