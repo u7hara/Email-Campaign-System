@@ -39,6 +39,7 @@ The user can initiate the email campaign to send personalized emails to the reci
 Displays the status and details of the email-sending process.
 
 ![Sending Details](Sending%20details.png)
+![Inbox](inbox.png)
 
 ## 7. Download Report
 
