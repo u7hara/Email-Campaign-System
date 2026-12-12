@@ -23,6 +23,7 @@ Upload the CSV file successfully.
 ## 4. Recipient Details
 
 Displays the recipient details extracted from the uploaded CSV file.
+Duplicate email addresses are detected to ensure that no recipient receives more than one email in the same inbox.
 
 ![Recipient Details](Recipient%20Details.png)
 
