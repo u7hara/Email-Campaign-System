@@ -44,7 +44,7 @@ Displays the status and details of the email-sending process.
 The application provides an option to download the email-sending report.
 
 ![Download Report](Download%20report.png)
-
+[View Report](sending_report.csv)
 
 
 
