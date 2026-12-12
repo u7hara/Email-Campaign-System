@@ -1,6 +1,48 @@
- # Personalized Email Campaign
+# Personalized Email Campaign
 
-### Input – CSV File
+**Developed by: Uthara Menon**
+
+## 1. Input – CSV File
+
+The application accepts a CSV file containing recipient names and email IDs.
+[View Input CSV](Test_data.csv)
+
+## 2. Application Overview
+
+The application provides an interface to upload recipient details and initiate the personalized email campaign.
+
+![Application Overview](Overview.png)
+
+## 3. Recipient Details
+
+Displays the recipient details extracted from the uploaded CSV file.
+
+![Recipient Details](Recipient%20Details.png)
+
+## 4. CSV Upload
+
+The application allows users to upload the CSV file successfully.
+
+![Upload Success](Uploaded%20successfully.png)
+
+## 5. Sending Emails
+
+The user can initiate the email campaign to send personalized emails to the recipients.
+
+![Send Emails](Send%20mails.png)
+
+## 6. Output – Sending Details
+
+Displays the status and details of the email-sending process.
+
+![Sending Details](Sending%20details.png)
+
+## 7. Download Report
+
+The application provides an option to download the email-sending report.
+
+![Download Report](Download%20report.png)
+
 
 
 
