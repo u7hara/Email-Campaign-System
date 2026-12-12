@@ -1,3 +1,6 @@
-Personalized Email Campaign
+ # Personalized Email Campaign
+
+### Input – CSV File
+
 
 
