@@ -13,17 +13,19 @@ The application provides an interface to upload recipient details and initiate t
 
 ![Application Overview](Overview.png)
 
-## 3. Recipient Details
+## 3. CSV Upload
+
+The application allows users to upload the CSV file successfully.
+
+![Upload Success](Uploaded%20successfully.png)
+
+
+## 4. Recipient Details
 
 Displays the recipient details extracted from the uploaded CSV file.
 
 ![Recipient Details](Recipient%20Details.png)
 
-## 4. CSV Upload
-
-The application allows users to upload the CSV file successfully.
-
-![Upload Success](Uploaded%20successfully.png)
 
 ## 5. Sending Emails
 
